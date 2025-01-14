@@ -12,7 +12,7 @@ This repository is for documenting standards and not for implementation help. Fo
 
 # Overall process:
 - Step 1: Anyone can create discussions. 
-- Step 2: Once a discussion has reached a critical number of likes, ME Foundation team will create an MIP in the Pool Requests section of the Github
+- Step 2: Once a discussion has reached a critical number of likes, ME Foundation team will create an MIP in the Pull Requests section of the Github
 - Step 3: The Foundation team will take MIPs onchain for voting initiatives on the Foundation’s platform.
 - Step 4: Approved votes will move forward into implementation and activation, as detailed below in the idea lifecycle.
 
